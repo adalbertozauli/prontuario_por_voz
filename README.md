@@ -4,11 +4,13 @@ Aplicativo desktop simples para Windows, feito em Python e PySide6, para gravar 
 
 Este aplicativo é uma ferramenta de documentação. O médico deve revisar todo texto antes de copiar para o prontuário.
 
-## Sobre o projeto
+## Sobre
 
-Este app nasceu de uma necessidade prática de consultório: foi feito por um médico de PSF/APS, sem formação em programação, usando uma abordagem de vibecoding para criar uma ferramenta simples de uso próprio na rotina da atenção primária.
+Este aplicativo foi criado por um médico de PSF para uso próprio na rotina da atenção primária.
 
-Não é um dispositivo médico validado, não substitui julgamento clínico e não deve ser usado sem revisão humana. A proposta é apenas reduzir digitação e ajudar a organizar textos de prontuário.
+Não foi feito por uma empresa de software nem por um programador profissional. Foi desenvolvido com ajuda de IA, em estilo "vibecoding", a partir de uma necessidade bem prática: diminuir o tempo gasto digitando evoluções e organizar melhor os textos do prontuário.
+
+O app não toma decisões clínicas, não substitui o médico e não é um dispositivo médico validado. Todo texto gerado deve ser revisado antes de ser copiado para o prontuário.
 
 ## O que o app faz
 
