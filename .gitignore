@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+.build_venv/
+venv/
+env/
+dist/
+build/
+*.log
+*.tmp
+*.map
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+temp/*.wav
